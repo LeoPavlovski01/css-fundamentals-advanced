@@ -1,0 +1,25 @@
+* {
+  font-family: monospace;
+}
+body {
+  font-size: 22px;
+  border: 1px solid black;
+}
+p {
+  color: purple;
+}
+h1,
+h2 {
+  color: blue;
+}
+.gray {
+  color: gray;
+}
+.highlight {
+  text-transform: uppercase;
+  background-color: gold;
+}
+/*Id selector is not a best practice in a css*/
+#second {
+  font-style: italic;
+}
